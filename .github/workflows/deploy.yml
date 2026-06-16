@@ -23,9 +23,9 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}   # FTP password from 20i
           protocol: ftps                          # secure FTP; change to ftp only if 20i rejects it
 
-          # Your site now lives in public_html, and the domain serves public_html.
-          # If your FTP login opens straight INTO public_html, change this to ./
-          server-dir: ./public_html/
+          # Your domain serves public_html/serve-enfield, so deploy there.
+          # If your FTP login opens straight INTO public_html, change this to ./serve-enfield/
+          server-dir: ./public_html/serve-enfield/
           local-dir: ./
 
           exclude: |
