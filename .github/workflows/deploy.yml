@@ -1,0 +1,36 @@
+name: Deploy to 20i
+
+# Publishes the site automatically whenever changes are pushed to main.
+# Uploads straight into public_html over FTP — no 20i Git step, no nesting.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}   # lets you trigger a manual run from the Actions tab too
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Upload changed files to 20i over FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}       # FTP hostname from 20i
+          username: ${{ secrets.FTP_USERNAME }}   # FTP username from 20i
+          password: ${{ secrets.FTP_PASSWORD }}   # FTP password from 20i
+          protocol: ftps                          # secure FTP; change to ftp only if 20i rejects it
+
+          # Your site now lives in public_html, and the domain serves public_html.
+          # If your FTP login opens straight INTO public_html, change this to ./
+          server-dir: ./public_html/
+          local-dir: ./
+
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/.DS_Store
+            **/.gitignore
