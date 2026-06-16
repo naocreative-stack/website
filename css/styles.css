@@ -443,6 +443,7 @@ a.partner:hover { transform: translateY(-3px); }
   font-size: .9rem;
 }
 .cookie-banner.hidden { display: none; }
+.cookie-actions { display: flex; gap: 10px; flex: none; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {

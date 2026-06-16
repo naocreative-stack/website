@@ -10,15 +10,41 @@ if (navToggle && mainNav) {
   });
 }
 
-// Cookie / privacy notice
+// Cookie consent + Google Analytics (GA4)
+// Analytics only loads after the visitor clicks "Accept". Declining loads nothing.
+const GA_MEASUREMENT_ID = 'G-G68B7QL97X';
+
+function loadGoogleAnalytics() {
+  if (window.__seGaLoaded) return;
+  window.__seGaLoaded = true;
+  const s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_MEASUREMENT_ID;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', GA_MEASUREMENT_ID);
+}
+
 const banner = document.querySelector('.cookie-banner');
 if (banner) {
-  if (localStorage.getItem('se-cookie-ok')) {
+  const consent = localStorage.getItem('se-analytics-consent');
+  if (consent === 'granted') {
+    loadGoogleAnalytics();
+    banner.classList.add('hidden');
+  } else if (consent === 'denied') {
     banner.classList.add('hidden');
   }
-  const okBtn = banner.querySelector('button');
-  if (okBtn) okBtn.addEventListener('click', () => {
-    localStorage.setItem('se-cookie-ok', '1');
+  const acceptBtn = banner.querySelector('.cookie-accept');
+  const declineBtn = banner.querySelector('.cookie-decline');
+  if (acceptBtn) acceptBtn.addEventListener('click', () => {
+    localStorage.setItem('se-analytics-consent', 'granted');
+    loadGoogleAnalytics();
+    banner.classList.add('hidden');
+  });
+  if (declineBtn) declineBtn.addEventListener('click', () => {
+    localStorage.setItem('se-analytics-consent', 'denied');
     banner.classList.add('hidden');
   });
 }
