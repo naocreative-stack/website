@@ -29,9 +29,9 @@ jobs:
           local-dir: ./
 
           # Never upload repo/system files to the live site:
-          exclude:
-            - "**/.git*"
-            - "**/.git*/**"
-            - "**/.github/**"
-            - "**/.DS_Store"
-            - "**/.gitignore"
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/.DS_Store
+            **/.gitignore
