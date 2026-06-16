@@ -1,0 +1,37 @@
+name: Deploy to 20i
+
+# Publishes the site automatically whenever changes are pushed to main.
+# No manual "Deploy HEAD Commit" step needed once the three FTP secrets are set.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}   # lets you trigger a manual run from the Actions tab too
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Upload changed files to 20i over FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server:   ${{ secrets.FTP_SERVER }}     # FTP hostname from 20i (e.g. ftp.serve-enfield.com)
+          username: ${{ secrets.FTP_USERNAME }}   # FTP username from 20i
+          password: ${{ secrets.FTP_PASSWORD }}   # FTP password from 20i
+          protocol: ftps                          # 20i supports secure FTPS; change to ftp only if needed
+
+          # The folder your domain serves. Your site is in public_html/serve-enfield.
+          # If your FTP login opens straight INTO public_html, change this to ./serve-enfield/
+          server-dir: ./public_html/serve-enfield/
+          local-dir: ./
+
+          # Never upload repo/system files to the live site:
+          exclude:
+            - "**/.git*"
+            - "**/.git*/**"
+            - "**/.github/**"
+            - "**/.DS_Store"
+            - "**/.gitignore"
