@@ -26,7 +26,8 @@
     {"@type": "Church", "position": 2, "name": "Enfield Baptist Church", "url": "https://www.enfieldbaptistchurch.org.uk", "telephone": "+442083634263", "address": {"@type": "PostalAddress", "streetAddress": "Cecil Road", "addressLocality": "Enfield", "postalCode": "EN2 6TG", "addressCountry": "GB"}},
     {"@type": "Church", "position": 3, "name": "Christ Church URC", "url": "https://ccurc.org.uk", "address": {"@type": "PostalAddress", "streetAddress": "Chase Side", "addressLocality": "Enfield", "postalCode": "EN2 6NJ", "addressCountry": "GB"}},
     {"@type": "Church", "position": 4, "name": "Revival Christian Church of Enfield", "url": "https://rccenfield.org", "telephone": "+442083665007", "address": {"@type": "PostalAddress", "streetAddress": "47 London Road", "addressLocality": "Enfield", "postalCode": "EN2 6DS", "addressCountry": "GB"}},
-    {"@type": "Church", "position": 5, "name": "Rosedale Community Church", "url": "http://www.rosedalechurch.org", "address": {"@type": "PostalAddress", "streetAddress": "Andrews Lane", "addressLocality": "Cheshunt", "postalCode": "EN7 6LB", "addressCountry": "GB"}}
+    {"@type": "Church", "position": 5, "name": "Rosedale Community Church", "url": "http://www.rosedalechurch.org", "address": {"@type": "PostalAddress", "streetAddress": "Andrews Lane", "addressLocality": "Cheshunt", "postalCode": "EN7 6LB", "addressCountry": "GB"}},
+    {"@type": "Church", "position": 6, "name": "The King's House", "url": "https://www.thekingshouse.co.uk", "telephone": "+442088034528", "address": {"@type": "PostalAddress", "streetAddress": "4 Pegamoid Road", "addressLocality": "Edmonton, London", "postalCode": "N18 2NG", "addressCountry": "GB"}}
   ]
 }
 </script>
@@ -67,6 +68,7 @@
       <a href="https://ccurc.org.uk" target="_blank" rel="noopener"><img src="images/logo-christ-church-urc.png" alt="Christ Church URC"></a>
       <a href="https://rccenfield.org" target="_blank" rel="noopener"><img src="images/logo-revival.png" alt="Revival Christian Church"></a>
       <a href="http://www.rosedalechurch.org" target="_blank" rel="noopener"><img src="images/logo-rosedale.png" alt="Rosedale Church"></a>
+      <a href="https://www.thekingshouse.co.uk" target="_blank" rel="noopener"><img src="images/logo-kings-house.png" alt="The King's House"></a>
     </div>
   </div>
 </section>
@@ -84,10 +86,11 @@
         <option value="ccurc">Christ Church URC</option>
         <option value="revival">Revival Christian Church</option>
         <option value="rosedale">Rosedale Church</option>
+        <option value="kings">The King's House</option>
       </select>
       <select data-filter="type" aria-label="Filter by event type">
         <option value="">All event types</option>
-        <option value="service">Sunday services</option>
+        <option value="service">Church services</option>
         <option value="toddlers">Toddler groups</option>
         <option value="youth">Youth groups</option>
         <option value="coffee">Coffee mornings</option>
@@ -154,6 +157,20 @@
           <div class="card-foot"><span class="tag">Sunday service</span><img class="card-logo" src="images/logo-rosedale.png" alt="Rosedale Church logo"></div>
         </div>
       </div>
+      <div class="card project-card" data-church="kings" data-type="service" data-day="sunday">
+        <div class="card-body">
+          <h3>Sunday Worship Service</h3>
+          <p class="meta">The King's House &middot; 11:00am &middot; 4 Pegamoid Road, Edmonton, N18 2NG</p>
+          <div class="card-foot"><span class="tag">Sunday service</span><img class="card-logo" src="images/logo-kings-house.png" alt="The King's House logo"></div>
+        </div>
+      </div>
+      <div class="card project-card" data-church="kings" data-type="service" data-day="sunday">
+        <div class="card-body">
+          <h3>Communion Service</h3>
+          <p class="meta">The King's House &middot; 2nd Sunday &middot; 11:00am &middot; see website for dates &middot; 4 Pegamoid Road, Edmonton, N18 2NG</p>
+          <div class="card-foot"><span class="tag">Sunday service</span><img class="card-logo" src="images/logo-kings-house.png" alt="The King's House logo"></div>
+        </div>
+      </div>
     </div>
 
     <h3 class="day-heading">Monday</h3>
@@ -193,6 +210,13 @@
           <h3>Disciple (Youth)</h3>
           <p class="meta">Enfield Baptist Church &middot; Wednesdays &middot; after school until 6pm &middot; term time &middot; School year 7+ &middot; Cecil Road, EN2 6TG</p>
           <div class="card-foot"><span class="tag">Youth group</span><img class="card-logo" src="images/logo-enfield-baptist.png" alt="Enfield Baptist Church logo"></div>
+        </div>
+      </div>
+      <div class="card project-card" data-church="kings" data-type="service" data-day="wednesday">
+        <div class="card-body">
+          <h3>Mid-week Service</h3>
+          <p class="meta">The King's House &middot; Wednesdays &middot; 7:30pm &middot; 4 Pegamoid Road, Edmonton, N18 2NG</p>
+          <div class="card-foot"><span class="tag">Midweek service</span><img class="card-logo" src="images/logo-kings-house.png" alt="The King's House logo"></div>
         </div>
       </div>
     </div>
@@ -271,6 +295,15 @@
           <h3>Rosedale Church</h3>
           <p class="meta">Andrews Lane, Cheshunt, EN7 6LB</p>
           <p style="margin-top:10px"><a class="btn btn-outline" href="http://www.rosedalechurch.org" target="_blank" rel="noopener">Visit website</a></p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body" style="text-align:center">
+          <img class="partner-logo" src="images/logo-kings-house.png" alt="The King's House logo">
+          <h3>The King's House</h3>
+          <p class="meta">4 Pegamoid Road, Edmonton, London, N18 2NG</p>
+          <p><a href="tel:+442088034528">020 8803 4528</a></p>
+          <p style="margin-top:10px"><a class="btn btn-outline" href="https://www.thekingshouse.co.uk" target="_blank" rel="noopener">Visit website</a></p>
         </div>
       </div>
     </div>

@@ -79,6 +79,6 @@ if (filterSelects.length) {
 }
 
 // Image fallback: hide any image whose file isn't in images/ yet
-document.querySelectorAll('.logo img, .card-img, .partner-logo, .card-logo').forEach(img => {
+document.querySelectorAll('.logo img, .card-img, .partner-logo, .card-logo, .logo-strip-row img').forEach(img => {
   img.addEventListener('error', () => { img.style.display = 'none'; });
 });
