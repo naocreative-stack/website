@@ -28,7 +28,8 @@
     {"@type": "Church", "position": 4, "name": "Revival Christian Church of Enfield", "url": "https://rccenfield.org", "telephone": "+442083665007", "address": {"@type": "PostalAddress", "streetAddress": "47 London Road", "addressLocality": "Enfield", "postalCode": "EN2 6DS", "addressCountry": "GB"}},
     {"@type": "Church", "position": 5, "name": "Rosedale Community Church", "url": "http://www.rosedalechurch.org", "address": {"@type": "PostalAddress", "streetAddress": "Andrews Lane", "addressLocality": "Cheshunt", "postalCode": "EN7 6LB", "addressCountry": "GB"}},
     {"@type": "Church", "position": 6, "name": "The King's House", "url": "https://www.thekingshouse.co.uk", "telephone": "+442088034528", "address": {"@type": "PostalAddress", "streetAddress": "4 Pegamoid Road", "addressLocality": "Edmonton, London", "postalCode": "N18 2NG", "addressCountry": "GB"}},
-    {"@type": "Church", "position": 7, "name": "Enfield Vineyard Church", "url": "https://www.enfieldvineyardchurch.com", "email": "admin@enfieldvineyardchurch.com", "address": {"@type": "PostalAddress", "streetAddress": "32-36 Brigadier Hill", "addressLocality": "Enfield", "postalCode": "EN2 0NQ", "addressCountry": "GB"}}
+    {"@type": "Church", "position": 7, "name": "Enfield Vineyard Church", "url": "https://www.enfieldvineyardchurch.com", "email": "admin@enfieldvineyardchurch.com", "address": {"@type": "PostalAddress", "streetAddress": "32-36 Brigadier Hill", "addressLocality": "Enfield", "postalCode": "EN2 0NQ", "addressCountry": "GB"}},
+    {"@type": "Church", "position": 8, "name": "Newlife Church, Palmers Green", "url": "https://newlifepalmersgreen.org.uk", "telephone": "+442082457219", "address": {"@type": "PostalAddress", "streetAddress": "211 Green Lanes", "addressLocality": "Palmers Green, London", "postalCode": "N13 4UH", "addressCountry": "GB"}}
   ]
 }
 </script>
@@ -71,6 +72,7 @@
       <a href="http://www.rosedalechurch.org" target="_blank" rel="noopener"><img src="images/logo-rosedale.png" alt="Rosedale Church"></a>
       <a href="https://www.thekingshouse.co.uk" target="_blank" rel="noopener"><img src="images/logo-kings-house.png" alt="The King's House"></a>
       <a href="https://www.enfieldvineyardchurch.com" target="_blank" rel="noopener"><img src="images/logo-enfield-vineyard.png" alt="Enfield Vineyard Church"></a>
+      <a href="https://newlifepalmersgreen.org.uk" target="_blank" rel="noopener"><img src="images/logo-new-life.png" alt="Newlife Church, Palmers Green"></a>
     </div>
   </div>
 </section>
@@ -90,6 +92,7 @@
         <option value="rosedale">Rosedale Church</option>
         <option value="kings">The King's House</option>
         <option value="vineyard">Enfield Vineyard Church</option>
+        <option value="newlife">Newlife Church, Palmers Green</option>
       </select>
       <select data-filter="type" aria-label="Filter by event type">
         <option value="">All event types</option>
@@ -97,6 +100,7 @@
         <option value="toddlers">Toddler groups</option>
         <option value="youth">Youth groups</option>
         <option value="coffee">Coffee mornings</option>
+        <option value="community">Community meals</option>
       </select>
       <select data-filter="day" aria-label="Filter by day">
         <option value="">All days</option>
@@ -104,6 +108,7 @@
         <option value="monday">Monday</option>
         <option value="tuesday">Tuesday</option>
         <option value="wednesday">Wednesday</option>
+        <option value="thursday">Thursday</option>
         <option value="friday">Friday</option>
       </select>
     </div>
@@ -181,6 +186,13 @@
           <div class="card-foot"><span class="tag">Sunday service</span><img class="card-logo" src="images/logo-enfield-vineyard.png" alt="Enfield Vineyard Church logo"></div>
         </div>
       </div>
+      <div class="card project-card" data-church="newlife" data-type="service" data-day="sunday">
+        <div class="card-body">
+          <h3>Sunday Service</h3>
+          <p class="meta">Newlife Church &middot; 10:30am &middot; 211 Green Lanes, Palmers Green, N13 4UH</p>
+          <div class="card-foot"><span class="tag">Sunday service</span><img class="card-logo" src="images/logo-new-life.png" alt="Newlife Church logo"></div>
+        </div>
+      </div>
     </div>
 
     <h3 class="day-heading">Monday</h3>
@@ -236,6 +248,24 @@
           <div class="card-foot"><span class="tag">Midweek service</span><img class="card-logo" src="images/logo-kings-house.png" alt="The King's House logo"></div>
         </div>
       </div>
+      <div class="card project-card" data-church="newlife" data-type="community" data-day="wednesday">
+        <div class="card-body">
+          <h3>Community Meal</h3>
+          <p class="meta">Newlife Church &middot; Wednesdays &middot; 5:30pm &middot; 211 Green Lanes, Palmers Green, N13 4UH</p>
+          <div class="card-foot"><span class="tag">Community meal</span><img class="card-logo" src="images/logo-new-life.png" alt="Newlife Church logo"></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="day-heading">Thursday</h3>
+    <div class="grid grid-3">
+      <div class="card project-card" data-church="newlife" data-type="toddlers" data-day="thursday">
+        <div class="card-body">
+          <h3>Toddler Group</h3>
+          <p class="meta">Newlife Church &middot; Thursdays &middot; 9:30am &middot; 211 Green Lanes, Palmers Green, N13 4UH</p>
+          <div class="card-foot"><span class="tag">Toddler group</span><img class="card-logo" src="images/logo-new-life.png" alt="Newlife Church logo"></div>
+        </div>
+      </div>
     </div>
 
     <h3 class="day-heading">Friday</h3>
@@ -259,6 +289,13 @@
           <h3>Firestorm</h3>
           <p class="meta">Chase Family Church &middot; Fridays &middot; 7&ndash;9:30pm &middot; School years 6&ndash;13 &middot; Shirley Road, EN2 6SB</p>
           <div class="card-foot"><span class="tag">Youth group</span><img class="card-logo" src="images/logo-chase-family.png" alt="Chase Family Church logo"></div>
+        </div>
+      </div>
+      <div class="card project-card" data-church="newlife" data-type="youth" data-day="friday">
+        <div class="card-body">
+          <h3>Youth Group</h3>
+          <p class="meta">Newlife Church &middot; Fridays &middot; 7:30pm &middot; 211 Green Lanes, Palmers Green, N13 4UH</p>
+          <div class="card-foot"><span class="tag">Youth group</span><img class="card-logo" src="images/logo-new-life.png" alt="Newlife Church logo"></div>
         </div>
       </div>
     </div>
@@ -330,6 +367,15 @@
           <p class="meta">32&ndash;36 Brigadier Hill, Enfield, EN2 0NQ</p>
           <p><a href="mailto:admin@enfieldvineyardchurch.com">admin@enfieldvineyardchurch.com</a></p>
           <p style="margin-top:10px"><a class="btn btn-outline" href="https://www.enfieldvineyardchurch.com" target="_blank" rel="noopener">Visit website</a></p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-body" style="text-align:center">
+          <img class="partner-logo" src="images/logo-new-life.png" alt="Newlife Church logo">
+          <h3>Newlife Church, Palmers Green</h3>
+          <p class="meta">211 Green Lanes, Palmers Green, London, N13 4UH</p>
+          <p><a href="tel:+442082457219">020 8245 7219</a></p>
+          <p style="margin-top:10px"><a class="btn btn-outline" href="https://newlifepalmersgreen.org.uk" target="_blank" rel="noopener">Visit website</a></p>
         </div>
       </div>
     </div>
